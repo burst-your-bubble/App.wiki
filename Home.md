@@ -1,1 +1,1 @@
-Welcome to the App wiki!
+Welcome to the Burst Your Bubble wiki! We store most of our most important non-code documents here! Let us know if you'd like to see more things up here.
