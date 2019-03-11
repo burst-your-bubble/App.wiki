@@ -1,4 +1,4 @@
-**Prototype Link:**https://xd.adobe.com/view/fccd9b35-94a7-4939-6a38-e136108ae286-8afc/
+**Prototype Link:** https://xd.adobe.com/view/fccd9b35-94a7-4939-6a38-e136108ae286-8afc/
 
 **Tips:** Refrain from giving feedback based on aesthetic just yet, think about functionality and if the interface accomplishes that. Be detailed in why you like and dislike something, citing examples helps!
 
