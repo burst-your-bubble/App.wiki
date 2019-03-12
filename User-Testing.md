@@ -151,173 +151,175 @@ Loves Pac Man
 * Tries to register on the login page
 * Oh, Register! Tries again on the registration page
 
-About Modal: Okay, clear instructions
+**About Modal:** Okay, clear instructions
 
-Home
-Clicks on 60%   oppose topic
-Clicks article based on the topic of interest
+**Home**
+* Clicks on 60% oppose topic
+* Clicks article based on the topic of interest
 
-Article Page:
-The source is in the By Line so I already know what the source is!
-Clicks done reading
-Agrees with the article
-Finish without commenting
+**Article Page:**
+* The source is in the By Line so I already know what the source is!
+* Clicks done reading
+* Agrees with the article
+* Finish without commenting
 
-Back to home:
-I see all these headlines, but the headline isn't connected to the articles in the box
-I don’t know what the ties between the headlines and the article here are
-Sees a topic that has more connections, likes that
-Goes to Fox news article
+**Back to home:**
+* I see all these headlines, but the headline isn't connected to the articles in the box
+* I don’t know what the ties between the headlines and the article here are
+* Sees a topic that has more connections, likes that
+* Goes to Fox news article
 
-Article Page:
-It already tells you fox news, still clicks on show source
-This one didn’t really have an opinion, it’s pretty factual therefore it's neutral
-Is there a series of commands on all these? Probably would be?
-Join the conversation: I don’t have anything to say here, is there a comments section? 
-But you read the conversation after you read the article, then you’re not responding to a comment, everyone is starting a new article
-Comments should probably be at the bottom? That makes sense.
-Is that visible if you haven’t read the article? It probably should be! I feel like it’s kinda nice to have comments if you don’t know the source it’s nice to have the comments because you don’t have any bias against it.
-If it says Watch, it should have a video or a link to a video
+**Article Page:**
+* It already tells you fox news, still clicks on show source
+* This one didn’t really have an opinion, it’s pretty factual therefore it's neutral
+* Is there a series of commands on all these? Probably would be?
+* Join the conversation: I don’t have anything to say here, is there a comments section? 
+* But you read the conversation after you read the article, then you’re not responding to a comment, everyone is starting a new article
+* Comments should probably be at the bottom? That makes sense.
+* Is that visible if you haven’t read the article? It probably should be! I feel like it’s kinda nice to have comments if you don’t know the source it’s nice to have the comments because you don’t have any bias against it.
+* If it says Watch, it should have a video or a link to a video
 
-Home
-I really like the interface
-The circles and grey are great, the colors are what you responded to it
-Oooh I like that the color changes, it’s a nice touch
+**Home**
+* I really like the interface
+* The circles and grey are great, the colors are what you responded to it
+* Oooh I like that the color changes, it’s a nice touch
 
-Task Recollection
-Recall an article that you found interesting in your exploration.
-I don’t like Trump so I picked the topic
-I kinda wanted to see what would be under that and if it’s something kinda opposite it’s cool since it’s challenging me
-I wanted to learn more about it
-What was your stance on the opinion presented in that article? Were there articles on that topic you reacted differently to?
-I agreed with all of them so I didn’t really see a color change
-The difference makes me catch that fact that they were changing
-Do you remember the sources for the articles?
-CBS, Fox, NBC
-Some of them had a name in them, but a few I clicked Show Source
-How would you change the stance you gave on that article?
-Performed the task very simply
+* Task Recollection
 
-Experienced User
-Go directly to History Page to see if it's my History
-I wasn’t sure if it was the history of our project
+**Recall an article that you found interesting in your exploration.**
+* I don’t like Trump so I picked the topic
+* I kinda wanted to see what would be under that and if it’s something kinda opposite it’s cool since it’s challenging me
+* I wanted to learn more about it
 
-History Page
-This is pretty cool
-The article you’ve read and the responses
-I assume it's chronological, there’s no date like a timestamp
-I like these charts
-{pie charts} Which types of articles I tend to agree on
-I’d be interested to know if it’s left-leaning sources or left-leaning articles. I don’t know because it doesn’t say. I’d expect it to be the article
-{time series} There’s no description on the x-axis
-The color on the line is solid green. It’s the articles I agree with?
-The top bar is telling you trends, but it doesn’t tell you which articles were which
-I would want to know what constitutes a right leaning article
-The reading history could include that, “oh wow I thought I was x and I turned out to be y”
-I think it'll help with the understanding of my political opinions. It might lead to weeding out of opinions you don’t want to have.
+**What was your stance on the opinion presented in that article? Were there articles on that topic you reacted differently to?**
+* I agreed with all of them so I didn’t really see a color change
+* The difference makes me catch that fact that they were changing
 
-2 things you liked
-I like the color categorization, very easy to understand
-I loved the summary chart, it reflects on your use of the interface
+**Do you remember the sources for the articles?**
+* CBS, Fox, NBC
+* Some of them had a name in them, but a few I clicked Show Source
 
-2 things you’d like to improve
-I wasn’t sure if the headlines were just random headlines of the week. Maybe something on the top like Here is the headlines from today
-And the comments, being able to see the comments when you’re reading. If the goal is to have you form your own opinion then maybe show you the discussion before commenting.
+**How would you change the stance you gave on that article?**
+* Performed the task very simply
 
-H1:
-I think so, obviously, this is only US politics. I’m not sure how much time I’d spend going through all the articles,
-If I had a busy day would I be able to come back and read them later? How often do they update?
-I’m not sure what the relationship between the topic and the articles is. Like how were they selected
-They would be presenting the different perspectives on the topic
+**Experienced User**
 
-H2:
-Yea, I think so. There’s a certain stigma against certain sources and if I’d noticed I probably wouldn’t have read it.
+**Go directly to History Page to see if it's my History**
+* I wasn’t sure if it was the history of our project
 
-Is there any way you can have photos or videos from the article?
+* History Page
+* This is pretty cool
+* The article you’ve read and the responses
+* I assume it's chronological, there’s no date like a timestamp
+* I like these charts
+* {pie charts} Which types of articles I tend to agree on
+* I’d be interested to know if it’s left-leaning sources or left-leaning articles. I don’t know because it doesn’t say. I’d expect it to be the article
+* {time series} There’s no description on the x-axis
+* The color on the line is solid green. It’s the articles I agree with?
+* The top bar is telling you trends, but it doesn’t tell you which articles were which
+* I would want to know what constitutes a right leaning article
+* The reading history could include that, “oh wow I thought I was x and I turned out to be y”
+* I think it'll help with the understanding of my political opinions. It might lead to weeding out of opinions you don’t want to have.
+
+**2 things you liked**
+* I like the color categorization, very easy to understand
+* I loved the summary chart, it reflects on your use of the interface
+
+**2 things you’d like to improve**
+* I wasn’t sure if the headlines were just random headlines of the week. Maybe something on the top like Here is the headlines from today
+* And the comments, being able to see the comments when you’re reading. If the goal is to have you form your own opinion then maybe show you the discussion before commenting.
+
+**H1:**
+* I think so, obviously, this is only US politics. I’m not sure how much time I’d spend going through all the articles,
+* If I had a busy day would I be able to come back and read them later? How often do they update?
+* I’m not sure what the relationship between the topic and the articles is. Like how were they selected
+* They would be presenting the different perspectives on the topic
+
+**H2:**
+* Yea, I think so. There’s a certain stigma against certain sources and if I’d noticed I probably wouldn’t have read it.
+* Is there any way you can have photos or videos from the article?
 
-Interview # 4: Hashir Safdar ‘22
+## Interview # 4: Hashir Safdar ‘22
 
-5-minute Exploration:
-Login Page
-Goes right to the registration page
-About Modal: Clear instructions, like it more than a weird zoom in technique but it was a lot of text
+**5-minute Exploration:**
+* Login Page
+* Goes right to the registration page
+* About Modal: Clear instructions, like it more than a weird zoom in technique but it was a lot of text
 
-Home
-Looks for what’s interesting
-Finds a headline they like
+**Home**
+* Looks for what’s interesting
+* Finds a headline they like
 
-Article Page:
-Goes back via not now function
-It’s very nice to not have ads everywhere
-It’s light on the eyes
-Oh there’s also a time
-“OH Okay” - on clicking the show source button. Clicks on the source and goes to the article
-“Do I want to share my thing?” - On the comment modal
-Why would they ask me what I’m looking for
-I’m not really sure where it’s going, to people who agree with it or don’t agree with it
-Comments a “safe comment”
-Once you come back from the modal it’s unclear on how to get back to home
-I thought it was interesting because it surprised me, it was interesting to know after the fact = Show Source
-Clicks on the show source again to see the article on their website
-“I was curious if the website condensed what I’m reading”
-“Oh so it is shortened” - sees that the article was a bit cut off, it’s a smart shorter
-It’s interesting: I think both ways I got what I wanted to get out of it. I’m curious as to what happened but it was nice to have the information really quickly
+**Article Page:**
+* Goes back via not now function
+* It’s very nice to not have ads everywhere
+* It’s light on the eyes
+* Oh there’s also a time
+* “OH Okay” - on clicking the show source button. Clicks on the source and goes to the article
+* “Do I want to share my thing?” - On the comment modal
+* Why would they ask me what I’m looking for
+* I’m not really sure where it’s going, to people who agree with it or don’t agree with it
+* Comments a “safe comment”
+* Once you come back from the modal it’s unclear on how to get back to home
+* I thought it was interesting because it surprised me, it was interesting to know after the fact = Show Source
+* Clicks on the show source again to see the article on their website
+* “I was curious if the website condensed what I’m reading”
+* “Oh so it is shortened” - sees that the article was a bit cut off, it’s a smart shorter
+* It’s interesting: I think both ways I got what I wanted to get out of it. I’m curious as to what happened but it was nice to have the information really quickly
 
-History:
-Clicks on it, noticing a little more since I’m exploring the website
-I want to know a bit more about what’s happening when I comment
+**History:**
+* Clicks on it, noticing a little more since I’m exploring the website
+* I want to know a bit more about what’s happening when I comment
 
-BUG: Articles seemed to have shuffled during the session, the one the user opened isn’t there
+**Task Recollection**
+* Recall an article that you found interesting in your exploration.
+* Found it interesting, wanted to know more
 
-
-
-
-Task Recollection
-Recall an article that you found interesting in your exploration.
-Found it interesting, wanted to know more
-What was your stance on the opinion presented in that article? Were there articles on that topic you reacted differently to?
+**What was your stance on the opinion presented in that article? Were there articles on that topic you reacted differently to?**
+Easily figured it out
 
 
-Do you remember the sources for the articles?
-I’m curious to know, I want to know where it aligns. I don’t subscribe to a single source but I like to know where the information is coming from and it’s nice to know that my view aligns with them.
-How would you change the stance you gave on that article?
-Does it!
-For comments: I feel like it would show up for the people would disagree with me, the most productive conversations would come up! The more I think about it if this was like a community. Even community is a weird thing to say since you don’t have a community of news as much.
+**Do you remember the sources for the articles?**
+* I’m curious to know, I want to know where it aligns. I don’t subscribe to a single source but I like to know where the information is coming from and it’s nice to know that my view aligns with them.
 
-Experienced User
-There’s a very clear history button there (I guess the button was a bit small)
+**How would you change the stance you gave on that article?**
+* Does it!
+* For comments: I feel like it would show up for the people would disagree with me, the most productive conversations would come up! The more I think about it if this was like a community. Even community is a weird thing to say since you don’t have a community of news as much.
 
-History Page
-I love fun stats
-It’s interesting my political stance, as much as I feel right and left is problematic.
-It also has my reading history, it’s all just interesting stats.
-Expects the classification to be from the source, but I would hope it would be from the article
-I read a lot of right-leaning and looks like I agree with some of it too
-I would hope that I know that an app is doing that and they can figure out your political interesting. It’s really interesting to see where do I share more with people
-The idea of someone telling me where I lie on the political spectrum is kinda weird
-I think the political stance is, as much as people like ascribing it to other people, it’s something you don’t like other people to ascribe to you.
-Wow this is interesting, I’d love to know how they did that
+**Experienced User**
+* There’s a very clear history button there (I guess the button was a bit small)
 
-2 things you liked
-It’s the ability to hide what sources it’s from, some news source is clickbait but it turned out not to be the case.
-I like how I can check through whether I like the article or not. It’s nice to know why I remembered it and what I thought about it
-I love the clean look especially in the articles
+**History Page**
+* I love fun stats
+* It’s interesting my political stance, as much as I feel right and left is problematic.
+* It also has my reading history, it’s all just interesting stats.
+* Expects the classification to be from the source, but I would hope it would be from the article
+* I read a lot of right-leaning and looks like I agree with some of it too
+* I would hope that I know that an app is doing that and they can figure out your political interesting. It’s really interesting to see where do I share more with people
+* The idea of someone telling me where I lie on the political spectrum is kinda weird
+* I think the political stance is, as much as people like ascribing it to other people, it’s something you don’t like other people to ascribe to you.
+* Wow this is interesting, I’d love to know how they did that
 
-2 things you’d like to improve
-It would be interesting to have some sort of control of how the article is being limited (thinks that the interface presents a smaller version of the article). I like to know what I’m reading
-The home page is kind of, I don’t know, as much as I like the text I do miss some type of graphics.
-The home page is too empty though
+**2 things you liked**
+* It’s the ability to hide what sources it’s from, some news source is clickbait but it turned out not to be the case.
+* I like how I can check through whether I like the article or not. It’s nice to know why I remembered it and what I thought about it
+* I love the clean look especially in the articles
 
-H1:
-I feel get most of my news sources from a limited list of sources and the opposing opinion is probably the opposite. But it takes a lot of time to find other opinions.
-I like having the easy option to have what I don’t agree with shown to me
-The one side I already read, I can still do all that but I can see more here.
-If I just wanted to see opposing news I’d just go to Fox and find something but it was easy to find things I actually cared about here.
+**2 things you’d like to improve**
+* It would be interesting to have some sort of control of how the article is being limited (thinks that the interface presents a smaller version of the article). I like to know what I’m reading
+* The home page is kind of, I don’t know, as much as I like the text I do miss some type of graphics.
+* The home page is too empty though
 
-H2:
-Oh definitely.
-Clicking show and being surprised that there isn’t that much of a difference as I thought. Yes, there are differences but they're not significant enough.
-The idea of something that represents other opinions is pretty cool.
+**H1:**
+* I feel get most of my news sources from a limited list of sources and the opposing opinion is probably the opposite. But it takes a lot of time to find other opinions.
+* I like having the easy option to have what I don’t agree with shown to me
+* The one side I already read, I can still do all that but I can see more here.
+* If I just wanted to see opposing news I’d just go to Fox and find something but it was easy to find things I actually cared about here.
 
-It’s very easy to sell this data to target voters…
-I ended up reading lesser news nowadays, this is really interesting, I’m inclined right now to go check out more news apps and find more news.
+**H2:**
+* Oh definitely.
+* Clicking show and being surprised that there isn’t that much of a difference as I thought. Yes, there are differences but they're not significant enough.
+* The idea of something that represents other opinions is pretty cool.
+
+* It’s very easy to sell this data to target voters…
+* I ended up reading lesser news nowadays, this is really interesting, I’m inclined right now to go check out more news apps and find more news.
